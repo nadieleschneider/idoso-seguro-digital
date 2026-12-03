@@ -37,6 +37,9 @@ streamlit run app.py
 Abra o link gerado no terminal (geralmente http://localhost:8501) no seu navegador.
 (Para encerrar a execução, volte ao terminal e pressione Ctrl + C).
 
+<img width="4032" height="556" alt="image" src="https://github.com/user-attachments/assets/682b3740-8598-40a6-8d3e-80e8e2cb1261" />
+
+
 ---
 
 ## 📚 Documentação do Projeto

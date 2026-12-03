@@ -1,4 +1,5 @@
-Idoso Seguro Digital Protótipo de um guia de proteção contra golpes digitais para pessoas idosas.
+# Idoso Seguro Digital
+Protótipo de um guia de proteção contra golpes digitais para pessoas idosas.
 
 Funcionalidades Consulta de golpes com busca por nome e filtro por categoria. Quiz interativo com uma pergunta por vez, feedback imediato e revisão final. Orientações sobre canais oficiais para procurar ajuda. Conteúdo local em arquivos JSON; respostas do quiz não são armazenadas. Interface com fontes maiores, botões ampliados e cores de alto contraste. Como executar Instale o Python 3.10 ou superior.
 

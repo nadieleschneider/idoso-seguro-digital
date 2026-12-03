@@ -36,3 +36,12 @@ Certifique-se de ter o **Python 3.10** ou superior instalado em sua máquina.
 streamlit run app.py
 Abra o link gerado no terminal (geralmente http://localhost:8501) no seu navegador.
 (Para encerrar a execução, volte ao terminal e pressione Ctrl + C).
+
+---
+
+## 📚 Documentação do Projeto
+
+Se quiser conferir os detalhes teóricos e a apresentação do projeto, os arquivos estão disponíveis abaixo:
+
+- 📊 [Baixar Apresentação / Slides (PDF)](Slides.pdf)
+- 📝 [Baixar Trabalho Completo (PDF)](Projeto%20Completo.pdf)

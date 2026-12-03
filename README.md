@@ -37,7 +37,7 @@ streamlit run app.py
 Abra o link gerado no terminal (geralmente http://localhost:8501) no seu navegador.
 (Para encerrar a execução, volte ao terminal e pressione Ctrl + C).
  
-🌐 Aplicação online: https://seu-link.streamlit.app
+🌐 Aplicação online: (https://idoso-seguro-digital.streamlit.app/)
 
 ---
 

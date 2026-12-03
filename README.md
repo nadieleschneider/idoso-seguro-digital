@@ -1,6 +1,7 @@
 # 🛡️ Idoso Seguro Digital
 
 Protótipo de um guia interativo de proteção contra golpes digitais, desenvolvido com foco na acessibilidade e usabilidade para o público idoso.
+
 Objetivo
 Conscientizar idosos, familiares e cuidadores sobre golpes digitais, oferecendo orientações práticas de prevenção, identificação e denúncia.
 

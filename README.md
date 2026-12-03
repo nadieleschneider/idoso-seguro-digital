@@ -29,14 +29,10 @@ Certifique-se de ter o **Python 3.10** ou superior instalado em sua máquina.
 1. Clone este repositório ou baixe os arquivos.
 2. Abra o terminal na pasta raiz do projeto.
 3. Instale as dependências listadas no arquivo `requirements.txt`:
-
    ```bash
    pip install -r requirements.txt
-Inicie a aplicação com o Streamlit:
 
+   Inicie a aplicação com o Streamlit:
 streamlit run app.py
 Abra o link gerado no terminal (geralmente http://localhost:8501) no seu navegador.
-
 (Para encerrar a execução, volte ao terminal e pressione Ctrl + C).
-
-Salvando assim, o GitHub vai entender os blocos de código direitinho e a visualização vai ficar limpa e profissional igual às seções de cima!

@@ -1,9 +1,7 @@
 <img width="4032" height="1974" alt="image" src="https://github.com/user-attachments/assets/f61a029e-01da-4fbc-b612-692b2cbacf6c" /># 🛡️ Idoso Seguro Digital
 
 Protótipo de um guia interativo de proteção contra golpes digitais, desenvolvido com foco na acessibilidade e usabilidade para o público idoso.
-Objetivo
-Conscientizar idosos, familiares e cuidadores sobre golpes digitais, oferecendo orientações práticas de prevenção, identificação e denúncia.
-
+Objetivo: Conscientizar idosos, familiares e cuidadores sobre golpes digitais, oferecendo orientações práticas de prevenção, identificação e denúncia.
 ---
 
 ## 🚀 Funcionalidades
